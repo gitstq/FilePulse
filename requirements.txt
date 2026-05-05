@@ -1,0 +1,7 @@
+# FilePulse - 零外部依赖项目
+# FilePulse - Zero External Dependencies Project
+#
+# 本项目仅使用Python标准库，无需安装任何第三方依赖
+# This project uses only the Python standard library, no third-party dependencies needed
+#
+# Python 3.8+ required

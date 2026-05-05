@@ -1,0 +1,43 @@
+[build-system]
+# 构建系统 / Build system
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+# 项目元数据 / Project metadata
+name = "filepulse"
+version = "1.0.0"
+description = "Lightweight local file intelligent change detection and auto sync engine"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+authors = [
+    {name = "FilePulse Team", email = "filepulse@example.com"}
+]
+keywords = ["file", "sync", "watch", "monitor", "fingerprint", "change-detection"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Topic :: System :: Filesystems",
+    "Topic :: Utilities",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Operating System :: OS Independent",
+]
+
+[project.scripts]
+# CLI入口点 / CLI entry point
+filepulse = "filepulse.cli:main"
+
+[tool.setuptools]
+# 包发现 / Package discovery
+packages = ["filepulse"]
+
+[tool.setuptools.package-data]
+# 包数据文件 / Package data files
+"filepulse" = ["**/*.json", "**/*.yaml", "**/*.yml"]
